@@ -1,5 +1,10 @@
 # Changelog
 
+## 11 December 2026 · Category review refinements
+
+23:00 AEDT · 7f4f35f · Codex · preview.bin and hero-review/preview.bin. Preserves the tracker model name, distinguishes card actions for assistive navigation and refines service detail, local proof and review-screen copy. Each encrypted file is 29,190,860 bytes, 117 bytes larger than the previous build. Existing media and the password gate are retained. This follows PR #5.
+
+
 ## 11 December 2026 · Part identifiers in AU enquiry drafts
 
 22:55 AEDT · 18acd09 · Codex · preview.bin and hero-review/preview.bin. Preserves listed part identifiers for three featured products through review and edit. Six desktop and phone draft checks passed. Each encrypted file is 29,190,743 bytes, an increase of 45 bytes, with existing media and gate settings. This follows PR #4.
