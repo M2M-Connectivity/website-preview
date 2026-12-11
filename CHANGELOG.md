@@ -1,5 +1,10 @@
 # Changelog
 
+## 11 December 2026 · Part identifiers in AU enquiry drafts
+
+22:55 AEDT · 18acd09 · Codex · preview.bin and hero-review/preview.bin. Preserves listed part identifiers for three featured products through review and edit. Six desktop and phone draft checks passed. Each encrypted file is 29,190,743 bytes, an increase of 45 bytes, with existing media and gate settings. This follows PR #4.
+
+
 ## 11 December 2026 · AU category selection and enquiry review
 
 22:51 AEDT · `3ce7861` · Codex · `preview.bin` and `hero-review/preview.bin`. The 12 Australian category guides now show the full-range link near the start and explain fit and selection checks for 34 examples. Expert, availability, replacement and service enquiries carry their context into an editable local draft. Reviewers can return to the options and reopen the draft.
