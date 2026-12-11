@@ -1,5 +1,11 @@
 # Changelog
 
+## 11 December 2026 · AU category guides and enquiry review
+
+22:20 AEDT · `697177f` · Codex · `preview.bin` and `hero-review/preview.bin`. Adds 12 category guides with a selection of models, a route into each full model list and category-specific availability and expert enquiry drafts. The guides and both enquiry actions were tested at 390 px and 1440 px. This release builds on the previous preview.
+
+Each encrypted payload is 29,185,455 bytes, an increase of 3,355 bytes. Embedded media assets are unchanged. Both preview entrances use the same package and retain the existing password gate and indexing exclusions. Enquiry reviews are local drafts.
+
 ## 11 December 2026 · Australian team preview candidate
 
 11:39 AEDT · `62f30b2` · Codex · `preview.bin` and `hero-review/preview.bin`. Updates the Australian homepage and simplifies the buyer's path to a reviewable enquiry. Product and comparison selections carry through to the draft. Commercial, partner and support routes remain distinct. The preview prepares local drafts. This is a new release candidate with no revert.
