@@ -1,5 +1,12 @@
 # Changelog
 
+## 11 December 2026 · AU category selection and enquiry review
+
+22:51 AEDT · `3ce7861` · Codex · `preview.bin` and `hero-review/preview.bin`. The 12 Australian category guides now show the full-range link near the start and explain fit and selection checks for 34 examples. Expert, availability, replacement and service enquiries carry their context into an editable local draft. Reviewers can return to the options and reopen the draft.
+
+Both encrypted bundles are 29,190,698 bytes, an increase of 5,243 bytes. No media assets changed. Existing password and indexing controls are retained. This is an update to the preview released by PR #3.
+
+
 ## 11 December 2026 · AU category guides and enquiry review
 
 22:20 AEDT · `697177f` · Codex · `preview.bin` and `hero-review/preview.bin`. Adds 12 category guides with a selection of models, a route into each full model list and category-specific availability and expert enquiry drafts. The guides and both enquiry actions were tested at 390 px and 1440 px. This release builds on the previous preview.
