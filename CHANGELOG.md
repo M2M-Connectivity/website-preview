@@ -1,5 +1,11 @@
 # Changelog
 
+## 11 December 2026 · Australian team preview candidate
+
+11:39 AEDT · `62f30b2` · Codex · `preview.bin` and `hero-review/preview.bin`. Updates the Australian homepage and simplifies the buyer's path to a reviewable enquiry. Product and comparison selections carry through to the draft. Commercial, partner and support routes remain distinct. The preview prepares local drafts. This is a new release candidate with no revert.
+
+Each payload is 29,182,100 bytes, an increase of 2,123 bytes. No media assets changed. Both paths use the same encrypted file. The existing gate, alternate-password configuration, robots directives and referrer policy are retained. Phone and desktop Chromium checks covered the buyer flows and the existing video's paused state with reduced motion enabled.
+
 Dates are Australian Eastern Daylight Time (AEDT, UTC+11). Australia/Sydney was on daylight saving for every commit below.
 
 This log was back-filled on 8 December 2026 from the 29 commits on `main` at `5a2c4a21`. Entries use the git author, the commit message, and the files each commit changed. `preview.bin` was not decrypted. Where a message describes the catalogue, the hero, Patch, the footer, or navigation, that description is the commit message only.
