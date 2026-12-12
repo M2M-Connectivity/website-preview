@@ -1,5 +1,9 @@
 # Changelog
 
+## 13 December 2026 · AU guided buying
+
+06:26 AEDT · af22bfa · Codex · preview.bin and hero-review/preview.bin. Each encrypted file is 29,209,817 bytes, up 7,314 bytes with no new media. Adds six selection guides, revised homepage, procurement search, parts-list review and model actions. Draft-only preview. The gate, hero motion and indexing controls are unchanged. Browser checks used reduced motion. Full accessibility and pause behaviour were not reassessed. Follows PR #7 without reverting a release.
+
 ## 12 December 2026 · AU search and enquiry pathways
 
 14:21 AEDT · a43f4df · Codex · preview.bin and hero-review/preview.bin. Each encrypted file is 29,202,503 bytes, up 11,643 bytes. No new embedded media. Adds guided searches and landing pages, preserves model and project context, and supports email or phone in editable review-only drafts. No live submissions or analytics delivery. The existing password gate, indexing safeguards and hero media are unchanged. Reduced motion was enabled in browser tests. Hero pause behaviour and full accessibility conformance were not reassessed. This follows PR #6 without reverting a release.
