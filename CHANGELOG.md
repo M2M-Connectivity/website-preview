@@ -1,5 +1,9 @@
 # Changelog
 
+## 12 December 2026 · AU search and enquiry pathways
+
+14:21 AEDT · a43f4df · Codex · preview.bin and hero-review/preview.bin. Each encrypted file is 29,202,503 bytes, up 11,643 bytes. No new embedded media. Adds guided searches and landing pages, preserves model and project context, and supports email or phone in editable review-only drafts. No live submissions or analytics delivery. The existing password gate, indexing safeguards and hero media are unchanged. Reduced motion was enabled in browser tests. Hero pause behaviour and full accessibility conformance were not reassessed. This follows PR #6 without reverting a release.
+
 ## 11 December 2026 · Category review refinements
 
 23:00 AEDT · 7f4f35f · Codex · preview.bin and hero-review/preview.bin. Preserves the tracker model name, distinguishes card actions for assistive navigation and refines service detail, local proof and review-screen copy. Each encrypted file is 29,190,860 bytes, 117 bytes larger than the previous build. Existing media and the password gate are retained. This follows PR #5.
