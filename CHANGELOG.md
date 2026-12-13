@@ -1,5 +1,9 @@
 # Changelog
 
+## 13 December 2026 · AU hero video restoration
+
+16:23 AEDT · c00d385 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 29,211,961 bytes, up 2,112,049 bytes with the approved restoration of the three original clips. Reverses only the static hero change in e82f0fc at James Richmond’s request. Retains the hardware shortcuts, search and enquiry changes. Verified muted rotation, crossfades, pause and resume, manual selection and the reduced-motion stills in Chrome. Search focus pauses playback. Gate and indexing controls are unchanged.
+
 ## 13 December 2026 · AU homepage and enquiry refinement
 
 16:10 AEDT · e82f0fc · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 27,099,912 bytes, down 2,109,905 bytes. Replaces rotating hero footage with one static image for both motion preferences, restores overlapping hardware shortcuts and brings field evidence and manufacturers forward. Improves search, support routing and editable enquiry handoff. Tested at seven widths with synthetic inputs and no live sends. Full accessibility conformance remains unverified. Both existing gate paths and indexing controls are unchanged. Follows PR #8 without reverting a release.
