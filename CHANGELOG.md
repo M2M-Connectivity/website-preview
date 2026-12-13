@@ -1,5 +1,9 @@
 # Changelog
 
+## 13 December 2026 · AU homepage and enquiry refinement
+
+16:10 AEDT · e82f0fc · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 27,099,912 bytes, down 2,109,905 bytes. Replaces rotating hero footage with one static image for both motion preferences, restores overlapping hardware shortcuts and brings field evidence and manufacturers forward. Improves search, support routing and editable enquiry handoff. Tested at seven widths with synthetic inputs and no live sends. Full accessibility conformance remains unverified. Both existing gate paths and indexing controls are unchanged. Follows PR #8 without reverting a release.
+
 ## 13 December 2026 · AU guided buying
 
 06:26 AEDT · af22bfa · Codex · preview.bin and hero-review/preview.bin. Each encrypted file is 29,209,817 bytes, up 7,314 bytes with no new media. Adds six selection guides, revised homepage, procurement search, parts-list review and model actions. Draft-only preview. The gate, hero motion and indexing controls are unchanged. Browser checks used reduced motion. Full accessibility and pause behaviour were not reassessed. Follows PR #7 without reverting a release.
