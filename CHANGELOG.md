@@ -1,5 +1,11 @@
 # Changelog
 
+## 18 December 2026 · AU buyer journeys and catalogue
+
+12:00 AEDT · 73fc97d · richmondjw · preview.bin and hero-review/preview.bin. Both encrypted files are 28,582,788 bytes, down 629,173 bytes each from the previous release. The AU catalogue now follows the last reconciled listing snapshot. The exact share of the reduction from embedded media was not measured. This release does not revert an earlier publish.
+
+Updated model search, category guidance, backup enquiries, partner introductions and editable enquiry summaries. Uncertain product details are flagged for review. Reduced decorative underlining while retaining visible links and focus cues. The three muted clips still rotate with crossfades, pause controls and reduced-motion stills. Checked 32 searches and 11 populated categories at mobile and desktop widths. These are prototype checks only. Full accessibility conformance and live enquiry delivery have not been verified. Password gates, indexing controls and delivery settings are unchanged.
+
 ## 13 December 2026 · AU hero video restoration
 
 16:23 AEDT · c00d385 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 29,211,961 bytes, up 2,112,049 bytes with the approved restoration of the three original clips. Reverses only the static hero change in e82f0fc at James Richmond’s request. Retains the hardware shortcuts, search and enquiry changes. Verified muted rotation, crossfades, pause and resume, manual selection and the reduced-motion stills in Chrome. Search focus pauses playback. Gate and indexing controls are unchanged.
