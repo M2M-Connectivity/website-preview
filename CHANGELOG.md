@@ -1,5 +1,11 @@
 # Changelog
 
+## 18 December 2026 · Guided Sales walkthrough
+
+16:45 AEDT · 26dba1a · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,592,827 bytes, up 10,039 bytes for the approved review tools. No new media was added. This release does not revert an earlier publish.
+
+Adds seven guided paths, in-page pins, replies, resolution and reopening, plus a private notes download. Shared feedback uses a dedicated encrypted review store. Everyone with preview access can participate. Reviewer names are self-reported. Checked desktop and mobile journeys, keyboard placement, interrupted saves and synchronisation across two isolated browser sessions using synthetic comments. Existing videos, motion controls, password gates, indexing controls and enquiry delivery are unchanged. Full accessibility conformance and live enquiry delivery remain unverified.
+
 ## 18 December 2026 · AU buyer journeys and catalogue
 
 12:00 AEDT · 73fc97d · richmondjw · preview.bin and hero-review/preview.bin. Both encrypted files are 28,582,788 bytes, down 629,173 bytes each from the previous release. The AU catalogue now follows the last reconciled listing snapshot. The exact share of the reduction from embedded media was not measured. This release does not revert an earlier publish.
