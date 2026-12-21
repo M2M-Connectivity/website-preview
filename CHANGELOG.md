@@ -1,5 +1,11 @@
 # Changelog
 
+## 21 December 2026 · More precise pins and reliable shared comments
+
+16:08 AEDT · b0dd777 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,598,197 bytes, up 2,128 bytes for the review tools. No media was added or changed. This release does not revert an earlier publish.
+
+Reviewers can see a pin while writing, select headings by keyboard and filter page notes by status. Pins follow headings when text wraps. Replies work immediately after saving. The review board warns about unreadable updates and refreshes conflicting status changes. Desktop and mobile checks covered the encrypted candidate, both gates, all seven journeys and a legacy pin. The password gates, indexing controls, hero and enquiry delivery are unchanged. Motion and full accessibility conformance were not reassessed in this release.
+
 ## 21 December 2026 · Sales review and feedback board
 
 14:25 AEDT · 39305b7 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,596,069 bytes, up 3,242 bytes for approved review functionality. No media was added. This does not revert an earlier release.
