@@ -1,5 +1,11 @@
 # Changelog
 
+## 21 December 2026 · Simplified annotation interface
+
+16:36 AEDT · 72519bb · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,598,823 bytes, up 626 bytes for the review interface. No media changed. This release does not revert an earlier publish.
+
+The white Sales review panel uses yellow pins, light note cards and a charcoal toolbar to distinguish feedback from site content. Both candidate gates passed desktop and mobile checks for sign-in, pin placement, cancellation and read-only sync. Isolated tests covered shared replies and interrupted saves. The review service, gate controls, enquiry flow and videos are unchanged. Motion and full accessibility conformance were not reassessed.
+
 ## 21 December 2026 · More precise pins and reliable shared comments
 
 16:08 AEDT · b0dd777 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,598,197 bytes, up 2,128 bytes for the review tools. No media was added or changed. This release does not revert an earlier publish.
