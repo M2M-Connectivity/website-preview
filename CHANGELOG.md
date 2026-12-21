@@ -1,5 +1,11 @@
 # Changelog
 
+## 21 December 2026 · AU homepage and Semtech
+
+20:03 AEDT · 3634166 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,599,892 bytes, down 325 bytes. Embedded media is unchanged. This release does not revert an earlier publish.
+
+The homepage now leads with critical communications and Semtech AirLink, presents seven customer tasks and keeps existing customer support separate. The walkthrough starts with a remote pump station. Desktop and mobile checks reached editable enquiries from all seven paths. No enquiry was sent. The three existing hero films retain pause and resume controls, with manual scene selection and no autoplay under reduced motion. Both candidate gates and read-only feedback sync passed. Full accessibility conformance was not assessed.
+
 ## 21 December 2026 · Sales review by customer need
 
 19:25 AEDT · c6c277f · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,600,217 bytes, up 1,394 bytes for the walkthrough. No media changed. This release does not revert an earlier publish.
