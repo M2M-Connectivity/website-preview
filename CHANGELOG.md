@@ -1,5 +1,11 @@
 # Changelog
 
+## 21 December 2026 · Sales review and feedback board
+
+14:25 AEDT · 39305b7 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,596,069 bytes, up 3,242 bytes for approved review functionality. No media was added. This does not revert an earlier release.
+
+The review now explains the changes, introduces the seven journeys in three steps and brings document comments and site pins into one searchable view. Tested all seven journeys at desktop and phone sizes. An isolated feedback simulation covered replies, filters, reopening and download. The existing feedback service passed a separate read-only connectivity check. Existing gate, indexing controls, video behaviour and enquiry delivery are unchanged.
+
 ## 18 December 2026 · Guided Sales walkthrough
 
 16:45 AEDT · 26dba1a · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,592,827 bytes, up 10,039 bytes for the approved review tools. No new media was added. This release does not revert an earlier publish.
