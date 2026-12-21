@@ -1,5 +1,11 @@
 # Changelog
 
+## 21 December 2026 · Enquiry edits and partner handover
+
+23:30 AEDT · 964936c · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,056,925 bytes, up 590 bytes. No media was added or removed. This release does not revert an earlier publish.
+
+When a buyer changes models, the draft and the review event now agree on the enquiry type. Partner referrals and reseller applications remain separate. Shared selections explain what still needs checking. Desktop and mobile checks covered all seven journeys, draft edits and clearing, both password gates, read-only feedback sync, yellow pin cancellation, hero controls and reduced motion. No enquiry was sent. Access, indexing and the feedback service are unchanged. Live delivery, transfer permissions and full accessibility conformance remain unverified.
+
 ## 21 December 2026 · Buyer decisions and enquiry handovers
 
 23:06 AEDT · 9f11447 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,056,335 bytes, down 543,557 bytes. Three headings reuse existing case images. The precise compressed media share of the reduction is unknown. This release does not revert an earlier publish.
