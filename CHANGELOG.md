@@ -1,5 +1,13 @@
 # Changelog
 
+## 21 December 2026 · Semtech positioning and product navigation
+
+23:52 AEDT · 7101935 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,028,312 bytes, down 28,613 bytes. The Resources heading reuses an existing image. The exact share of the reduction due to embedded media is unknown. This release does not revert an earlier publish.
+
+Semtech leads the Australian hardware and advice paths. Earlier equipment names remain searchable for support. Product menus now open above the sticky action bar. The catalogue identifiers and both preview gates are unchanged.
+
+Before publishing, Chrome checks covered the three menu panels on three products at five widths. The encrypted candidate passed desktop and mobile checks for all seven journeys through unsent drafts, both password gates, feedback retrieval, pin cancellation, all three hero videos, pause, resume, reduced motion and manual scene controls. No enquiry or shared note was sent. Live delivery and full WCAG conformance were not tested.
+
 ## 21 December 2026 · Enquiry edits and partner handover
 
 23:30 AEDT · 964936c · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,056,925 bytes, up 590 bytes. No media was added or removed. This release does not revert an earlier publish.
