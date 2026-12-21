@@ -1,5 +1,11 @@
 # Changelog
 
+## 21 December 2026 · Buyer decisions and enquiry handovers
+
+23:06 AEDT · 9f11447 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,056,335 bytes, down 543,557 bytes. Three headings reuse existing case images. The precise compressed media share of the reduction is unknown. This release does not revert an earlier publish.
+
+The seven buyer journeys include clearer selection checks, shareable summaries and the next step for each enquiry. Product and service details remain subject to confirmation. Desktop and mobile checks covered the protected candidate, read-only feedback sync, editable enquiries and separate support. The three existing hero films passed pause, resume, manual selection and reduced motion checks. No enquiry was sent. Full accessibility conformance and live delivery remain unverified. Passwords, indexing controls and the feedback service are unchanged.
+
 ## 21 December 2026 · AU homepage and Semtech
 
 20:03 AEDT · 3634166 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,599,892 bytes, down 325 bytes. Embedded media is unchanged. This release does not revert an earlier publish.
