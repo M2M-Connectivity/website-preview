@@ -1,5 +1,11 @@
 # Changelog
 
+## 21 December 2026 · Sales review by customer need
+
+19:25 AEDT · c6c277f · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,600,217 bytes, up 1,394 bytes for the walkthrough. No media changed. This release does not revert an earlier publish.
+
+The review opens with seven prioritised buying journeys. Three additional checks remain available. Each journey includes a search example, steps to follow and a question for Sales. Existing journey links and feedback identifiers are retained. Local tests covered all seven search terms and enquiry paths on the prototype. Desktop and mobile candidate checks covered both gates, review navigation and shared sync. No enquiry was sent. Gate controls, the feedback service and the underlying site are unchanged. Motion and full accessibility conformance were not reassessed.
+
 ## 21 December 2026 · Simplified annotation interface
 
 16:36 AEDT · 72519bb · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted file is 28,598,823 bytes, up 626 bytes for the review interface. No media changed. This release does not revert an earlier publish.
