@@ -1,5 +1,12 @@
 # Changelog
 
+## 23 December 2026 · Review tools visible by default
+
+Both encrypted AU preview bundles now open with the compact review toolbar enabled by default. Reviewers can open Guide/Journeys, pin a note or view shared notes without activating the walkthrough. Escape closes a panel or cancels a pin, but retains the compact toolbar. Explicit walkthrough links still work.
+
+The two changed source expressions were tested at 320, 390 and 1440 px, including reload, a product deep link, Escape, pin cancellation and the notes/guide/explicit walkthrough paths. Both encrypted candidate gates passed password entry and read-only mock feedback checks at 1440 and 390 px with no writes or enquiries. Same salt, key wrapping, password gate, noindex and feedback credentials, with a fresh encryption nonce. Each encrypted file is 28,016,157 bytes. No media or buyer content changed. Production is outside this release.
+
+
 ## 21 December 2026 · Semtech positioning and product navigation
 
 23:52 AEDT · 7101935 · richmondjw · preview.bin and hero-review/preview.bin. Each encrypted copy is 28,028,312 bytes, down 28,613 bytes. The Resources heading reuses an existing image. The exact share of the reduction due to embedded media is unknown. This release does not revert an earlier publish.
